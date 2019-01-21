@@ -31,10 +31,11 @@ SpetraAero - это сообщество единомышленников об �
 - не смотря на вышеуказанное, любой членом правления сообщества имеет право оперативного вмешательства в любую дискуссию  для корректировки (что маловероятно) или уточнена (наиболее предпочтительный вариант) используемой терминологии (сленга) участниками сообщества.
   
 
-_//for non-Russian native language members//_
 
-# Welcome to the Spetra Aero for slack community!
+
+***
+# Welcome to the Spetra Aero community!
 Before you collaboration with community memeber strongly recommended to read this "Rules & Rights notice"
 
-**WHO WE ARE**
+**WHO WE ARE**  
 SpetraAero is a like-minded people community about Technology, Digitalization & Data Analysis for staleholders of Civil Aviation & Freight Logistics. 
