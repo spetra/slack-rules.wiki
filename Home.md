@@ -31,10 +31,8 @@ SpetraAero - это сообщество единомышленников об �
 - не смотря на вышеуказанное, любой членом правления сообщества имеет право оперативного вмешательства в любую дискуссию  для корректировки (что маловероятно) или уточнена (наиболее предпочтительный вариант) используемой терминологии (сленга) участниками сообщества.
   
 
-
-
 ***
-# Welcome to the Spetra Aero community!
+# Welcome to the SpetraAero community!
 Before you collaboration with community memeber strongly recommended to read this "Rules & Rights notice"
 
 **WHO WE ARE**  
